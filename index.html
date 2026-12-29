@@ -32,14 +32,14 @@ p{margin:0}
 
 /* nav */
 header{position:absolute;inset:0 0 auto 0;z-index:5}
-nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:22px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:8px;padding-bottom:8px}
 nav .logo{display:inline-flex;flex-direction:column;align-items:flex-end;text-decoration:none;color:#fff}
-nav .logo img{width:clamp(150px,18vw,210px)}
+nav .logo img{width:clamp(128px,15vw,190px)}
 nav .logo span{font-size:12px;font-weight:500;letter-spacing:.02em;color:rgba(255,255,255,.85);margin-top:-1.35em;padding-right:4px}
 nav ul{display:flex;gap:clamp(16px,3vw,36px);list-style:none;margin:0;padding:0}
 nav ul a{color:#fff;text-decoration:none;font-size:14px;font-weight:500;padding:12px 0;display:inline-block}
 nav ul a:hover,nav ul a:focus-visible{text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:6px;text-decoration-thickness:2px}
-@media(max-width:620px){nav ul li:nth-last-child(n+3){display:none}}
+@media(max-width:620px){nav ul li:nth-last-child(n+3){display:none}nav{gap:12px}nav ul{gap:14px}nav .logo span{font-size:10.5px}}
 
 /* hero */
 .hero{position:relative;min-height:clamp(680px,100vh,980px);padding-top:clamp(150px,18vh,220px);display:flex;align-items:flex-end;color:#fff;background:#2a2c3a}
@@ -281,7 +281,7 @@ footer .ig:hover,footer .ig:focus-visible{color:var(--green)}
   <section class="news" id="resources">
     <div class="wrap">
       <p class="kicker">Resources</p>
-      <h2>Worth reading if you own a home here</h2>
+      <h2>Worth reading if you own a home locally</h2>
       <p class="intro">Even well-loved homes wear down when nobody has explained how to care for them. These are stories and resources we think are worth your time.</p>
 
       <h3 class="col">Industry News</h3>
